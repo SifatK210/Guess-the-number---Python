@@ -52,12 +52,9 @@ python main.py
 
 ## 📷 Output Screenshot
 
-```markdown
-![Game Output](Screenshot 2026-05-22 143835.png)
+![Game Output](Screenshot%202026-05-22%20143835.png)
 
 ```
-
----
 
 ## 🌱 What I Learned
 - Working with functions
